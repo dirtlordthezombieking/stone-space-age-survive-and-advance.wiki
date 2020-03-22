@@ -1,0 +1,13 @@
+{|
+class="wikitable"
+style="width: 100%;"
+!colspan="4"|STONE
+|-
+|Generation
+|Nutural
+|common
+|Underground
+|-
+|colspan="1"|loot
+|colspan="3"|not yet added
+|}
