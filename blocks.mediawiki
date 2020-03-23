@@ -1,0 +1,17 @@
+
+|-
+|colspan="2"|Generation
+|-
+|type
+|Natural
+|-
+|Rarity
+|common
+|-
+|Location
+|Surface
+|-
+|colspan="2"|Loot
+|-
+|colspan="2"|Not yet added
+|}
