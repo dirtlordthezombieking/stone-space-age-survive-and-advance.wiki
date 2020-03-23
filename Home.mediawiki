@@ -6,16 +6,14 @@ The premise is simple you start with nothing and slowly advance your technologic
 {|
 class="wikitable"
 style="width: 100%;"
-!colspan="2"|BLOCKS
-|-
-|colspan="2"|Natural
+!colspan="2"|CATEGORIES
 |-
 |
-|[[blocks]]
+|[[Blocks]]
 |-
 |
-|[[Entities]]
+|Entities
 |-
 |
-|[[Items]]
+|Items
 |}
