@@ -1,3 +1,13 @@
 {|
-Dirt
+class="wikitable"
+style="width: 100%;"
+!colspan="4"|DIRT
+|-
+|Generation
+|Natural
+|common
+|sub-surface
+|-
+|colspan="1"|loot
+|colspan="3"|not yet added
 |}
