@@ -1,13 +1,20 @@
 {|
 class="wikitable"
 style="width: 100%;"
-!colspan="4"|STONE
+!colspan="2"|STONE
 |-
-|Generation
+|colspan="2"|Generation
+|-
+|type
 |Natural
-|common
-|Underground
 |-
-|colspan="1"|loot
-|colspan="3"|not yet added
+|Rarity
+|common
+|-
+|Location
+|underground
+|-
+|colspan="2"|Loot
+|-
+|colspan="2"|Not yet added
 |}
