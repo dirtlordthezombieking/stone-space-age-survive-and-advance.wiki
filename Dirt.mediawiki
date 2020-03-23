@@ -1,7 +1,7 @@
 {|
 class="wikitable"
 style="width: 100%;"
-!colspan="4"|DIRT
+!colspan="2"|DIRT
 |-
 |colspan="2"|Generation
 |-
