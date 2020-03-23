@@ -14,6 +14,6 @@ style="width: 100%;"
 |[[https://github.com/dirtlordthezombieking/stone-space-age-survive-and-advance/blob/master/Wiki/tree_small.png]]
 |[[Entities]]
 |-
-|
+|[[https://github.com/dirtlordthezombieking/stone-space-age-survive-and-advance/blob/master/gdx-game-android/assets/models/graphics/logs.png]]
 |Items
 |}
