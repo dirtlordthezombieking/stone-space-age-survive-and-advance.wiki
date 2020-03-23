@@ -1,17 +1,16 @@
-
+{|
+class="wikitable"
+style="width: 100%;"
+!colspan="2"|BLOCKS
 |-
-|colspan="2"|Generation
+|colspan="2"|Natural
 |-
-|type
-|Natural
+|
+|[[Dirt]]
 |-
-|Rarity
-|common
+|
+|[[Stone]]
 |-
-|Location
-|Surface
-|-
-|colspan="2"|Loot
-|-
-|colspan="2"|Not yet added
+|
+|[[Grass]]
 |}
