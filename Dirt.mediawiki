@@ -3,11 +3,18 @@ class="wikitable"
 style="width: 100%;"
 !colspan="4"|DIRT
 |-
-|Generation
-|Natural
-|common
-|sub-surface
+|colspan="2"|Generation
 |-
-|colspan="1"|loot
-|colspan="3"|not yet added
+|type
+|Natural
+|-
+|Rarity
+|common
+|-
+|Location
+|Sub-Surface
+|-
+|colspan="2"|Loot
+|-
+|colspan="2"|Not yet added
 |}
