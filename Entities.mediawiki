@@ -1,0 +1,10 @@
+{|
+class="wikitable"
+style="width: 100%;"
+!colspan="2"|ENTITIES
+|-
+|colspan="2"|Natural
+|-
+|[[https://github.com/dirtlordthezombieking/stone-space-age-survive-and-advance/blob/master/Wiki/tree_small.png]]
+|[[Tree]]
+|}
