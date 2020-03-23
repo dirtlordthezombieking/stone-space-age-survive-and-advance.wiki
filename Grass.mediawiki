@@ -23,4 +23,20 @@ style="width: 100%;"
 |colspan="2"|plant fibre
 |colspan="2"|100%
 |colspan="2"|1-5
+|-
+|colspan="6"|harvesting
+|-
+|colspan="3"|type
+|colspan="3"|plant
+|-
+|colspan="3"|teir
+|colspan="3"|0
+|-
+|colspan="3"|hardness
+|colspan="3"|3.0
+|-
+|colspan="6"|attributes
+|-
+|colspan="3"|collision
+|colspan="3"|no
 |}
