@@ -1,7 +1,9 @@
 {|
 class="wikitable"
 style="width: 100%;"
-!colspan="6"|GRASS
+!colspan="6"|GRASS!
+|-
+|colspan="6"|
 |-
 |colspan="6"|Generation
 |-
