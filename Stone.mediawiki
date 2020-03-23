@@ -1,6 +1,6 @@
 {|
 class="wikitable"
-style="width: 25%;
+style="width: 100%;
 white-space: pre-wrap;"
 !colspan="6"|STONE
 |-
@@ -63,5 +63,8 @@ white-space: pre-wrap;"
 |colspan="4"|collision
 |colspan="3"|yes
 |-
-|colspan="6"|RFP* (Remaining from previous): this refers to the previous maximum minus the selected previous selected amount
+|colspan="6"|<pre>RFP* (Remaining from previous):
+this refers to the previous
+maximum minus the selected
+Previous selected amount</pre>
 |}
