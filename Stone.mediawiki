@@ -1,20 +1,67 @@
 {|
 class="wikitable"
-style="width: 100%;"
-!colspan="2"|STONE
+style="width: 25%;
+white-space: pre-wrap;"
+!colspan="6"|STONE
 |-
-|colspan="2"|Generation
+|colspan="6"|[[https://github.com/dirtlordthezombieking/stone-space-age-survive-and-advance/blob/master/Wiki/stone_big.png]]
 |-
-|type
-|Natural
+|colspan="6"|Generation
 |-
-|Rarity
-|common
+|colspan="3"|type
+|colspan="3"|Natural
 |-
-|Location
-|underground
+|colspan="3"|Rarity
+|colspan="3"|common
 |-
-|colspan="2"|Loot
+|colspan="3"|Location
+|colspan="3"|underground
 |-
-|colspan="2"|Not yet added
+|colspan="3"|Loot
+|-
+|colspan="2"|item
+|colspan="2"|chance
+|colspan="2"|amount
+|-
+|colspan="2"|rocks
+|colspan="2"|100%
+|colspan="2"|0-1000
+|-
+|colspan="2"|copper ore
+|colspan="2"|100%
+|colspan="2"|0-RFP*
+|-
+|colspan="2"|coal
+|colspan="2"|100%
+|colspan="2"|0-RFP*
+|-
+|colspan="2"|iron ore
+|colspan="2"|100%
+|colspan="2"|0-RFP*
+|-
+|colspan="2"|gold ore
+|colspan="2"|100%
+|colspan="2"|0-RFP*
+|-
+|colspan="2"|rocks
+|colspan="2"|100%
+|colspan="2"|RFP*
+|-
+|colspan="6"|harvesting
+|-
+|colspan="3"|type
+|colspan="3"|hard
+|-
+|colspan="3"|teir
+|colspan="3"|1
+|-
+|colspan="3"|hardness
+|colspan="3"|0.2
+|-
+|colspan="6"|attributes
+|-
+|colspan="4"|collision
+|colspan="3"|yes
+|-
+|colspan="6"|RFP* (Remaining from previous): this refers to the previous maximum minus the selected previous selected amount
 |}
