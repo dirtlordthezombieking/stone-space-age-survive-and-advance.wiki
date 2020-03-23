@@ -1,0 +1,46 @@
+
+{|
+class="wikitable"
+style="width: 100%;"
+!colspan="6"|Dirt
+|-
+|colspan="6"|[[https://github.com/dirtlordthezombieking/stone-space-age-survive-and-advance/blob/master/Wiki/tree_big.png]]
+|-
+|colspan="6"|spawning
+|-
+|colspan="3"|spawns on
+|colspan="3"|grass
+|-
+|colspan="3"|Rarity
+|colspan="3"|common
+|-
+|colspan="3"|Location
+|colspan="3"|Surface
+|-
+|colspan="6"|Loot
+|-
+|colspan="2"|item
+|colspan="2"|chance
+|colspan="2"|amount
+|-
+|colspan="2"|logs
+|colspan="2"|100%
+|colspan="2"|50-100
+|-
+|colspan="2"|plant fibre
+|colspan="2"|100%
+|colspan="2"|10-20
+|-
+|colspan="6"|combat
+|-
+|colspan="3"|weaknesses
+|colspan="3"|axe,saw,hand
+|-
+|colspan="3"|health
+|colspan="3"|3
+|-
+|colspan="6"|behaviours
+|-
+|colspan="3"|needs support
+|colspan="3"|yes
+|}
