@@ -12,7 +12,7 @@ style="width: 100%;"
 |[[Blocks]]
 |-
 |[[https://github.com/dirtlordthezombieking/stone-space-age-survive-and-advance/blob/master/Wiki/tree_small.png]]
-|Entities
+|[[Entities]]
 |-
 |
 |Items
